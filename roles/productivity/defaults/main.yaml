@@ -8,4 +8,13 @@ productivity_applications:
     tags:
       - diagramming
       - gui application
+
+  - name: LibreOffice
+    description: Free cross-platform office suite.
+    docs: https://www.libreoffice.org/
+    repo: https://github.com/LibreOffice/core
+    packages:
+      homebrew: libreoffice
+    tags:
+      - office suite
       - open source
