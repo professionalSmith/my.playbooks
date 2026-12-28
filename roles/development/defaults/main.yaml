@@ -64,6 +64,16 @@ development_applications:
       - gui application
       - command line tool
 
+  - name: MySQL
+    description: Open source relational database management system.
+    docs: https://dev.mysql.com/doc/
+    repo: https://github.com/mysql/mysql-server
+    packages:
+      homebrew: mysql
+    tags:
+      - database
+      - mysql
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
