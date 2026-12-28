@@ -81,6 +81,16 @@ infrastructure_applications:
       - kubernetes
       - cluster management
 
+  - name: kubectx
+    description: Switch between kubectl contexts and namespaces.
+    repo: https://github.com/ahmetb/kubectx
+    packages:
+      homebrew: kubectx
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
   - name: kustomize
     repo:
       github: https://github.com/kubernetes-sigs/kustomize
