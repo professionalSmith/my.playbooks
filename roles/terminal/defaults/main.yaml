@@ -121,6 +121,16 @@ terminal_applications:
       - command line tool
       - text editor
 
+  - name: Starship
+    description: Cross-shell prompt.
+    docs: https://starship.rs/
+    repo: https://github.com/starship/starship
+    packages:
+      homebrew: starship
+    tags:
+      - command line tool
+      - shell prompt
+
   - name: tmux
     repo:
       github: https://github.com/tmux/tmux
