@@ -1,0 +1,7 @@
+- name: Install applications of productivity role (macOS).
+  community.general.homebrew:
+    name: '{{ app.packages.homebrew }}'
+    state: present
+  loop: '{{ productivity_applications }}'
+  loop_control:
+    loop_var: app
