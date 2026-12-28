@@ -1,4 +1,15 @@
 development_applications:
+  - name: act
+    description: Run GitHub Actions locally.
+    docs: https://nektosact.com
+    repo: https://github.com/nektos/act
+    packages:
+      homebrew: act
+    tags:
+      - command line tool
+      - github actions
+      - ci
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
