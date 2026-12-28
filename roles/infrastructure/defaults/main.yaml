@@ -62,6 +62,15 @@ infrastructure_applications:
       - kubernetes
       - package management
 
+  - name: ipcalc
+    description: Calculate network masks and ranges from an IP address.
+    docs: https://jodies.de/ipcalc
+    packages:
+      homebrew: ipcalc
+    tags:
+      - command line tools
+      - networking
+
   - name: kubecolor
     repo:
       github: https://github.com/kubecolor/kubecolor
