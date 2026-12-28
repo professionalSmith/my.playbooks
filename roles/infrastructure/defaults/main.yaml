@@ -29,6 +29,17 @@ infrastructure_applications:
       - cluster management
       - aws
 
+  - name: Headlamp
+    description: User interface for Kubernetes.
+    docs: https://headlamp.dev/
+    repo: https://github.com/kubernetes-sigs/headlamp
+    packages:
+      homebrew: headlamp
+    tags:
+      - gui application
+      - kubernetes
+      - cluster management
+
   - name: Helm
     repo:
       github: https://github.com/helm/helm
