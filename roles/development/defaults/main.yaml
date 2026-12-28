@@ -248,6 +248,16 @@ development_applications:
     tags:
       - command line tool
       - linter
+
+  - name: Jsonnet
+    description: Data templating language for defining JSON data.
+    docs: https://jsonnet.org/
+    repo: https://github.com/google/jsonnet
+    packages:
+      homebrew: jsonnet
+    tags:
+      - command line tool
+      - configuration language
       - json
 
   - name: Node Version Manager (nvm)
