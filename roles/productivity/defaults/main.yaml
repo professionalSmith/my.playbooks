@@ -30,3 +30,14 @@ productivity_applications:
       - knowledge management
       - note taking
       - open source
+
+  - name: Obsidian
+    description: Knowledge base on top of a local folder of Markdown files.
+    docs: https://obsidian.md/
+    packages:
+      homebrew: obsidian
+    tags:
+      - knowledge management
+      - note taking
+      - markdown
+      - closed source
