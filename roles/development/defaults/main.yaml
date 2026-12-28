@@ -260,6 +260,17 @@ development_applications:
       - database
       - graph database
 
+  - name: Lapce
+    description: Open source code editor written in Rust.
+    docs: https://lapce.dev/
+    repo: https://github.com/lapce/lapce
+    packages:
+      homebrew: lapce
+    tags:
+      - code editor
+      - gui application
+      - open source
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
