@@ -146,6 +146,16 @@ infrastructure_applications:
       - infrastructure provisioning
       - infrastructure as code
 
+  - name: Terraformer
+    description: Generate Terraform files from existing infrastructure.
+    repo: https://github.com/GoogleCloudPlatform/terraformer
+    packages:
+      homebrew: terraformer
+    tags:
+      - command line tools
+      - infrastructure as code
+      - terraform
+
   - name: Tilt
     repo:
       github: https://github.com/tilt-dev/tilt
