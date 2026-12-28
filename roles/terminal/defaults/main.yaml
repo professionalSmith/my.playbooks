@@ -216,6 +216,16 @@ terminal_applications:
       - command line tool
       - terminal multiplexer
 
+  - name: WezTerm
+    description: GPU-accelerated terminal emulator and multiplexer.
+    docs: https://wezterm.org/
+    repo: https://github.com/wezterm/wezterm
+    packages:
+      homebrew: wezterm
+    tags:
+      - terminal emulator
+      - terminal multiplexer
+
   - name: Yazi
     description: Terminal file manager
     docs: https://yazi-rs.github.io/
