@@ -42,6 +42,17 @@ development_applications:
       - code editor
       - closed source
 
+  - name: Bearer
+    description: Data-first security scanner that finds risks and vulnerabilities in code.
+    docs: https://docs.bearer.com/
+    repo: https://github.com/Bearer/bearer
+    packages:
+      homebrew: bearer/tap/bearer
+    tags:
+      - command line tool
+      - security scanner
+      - static analysis
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
