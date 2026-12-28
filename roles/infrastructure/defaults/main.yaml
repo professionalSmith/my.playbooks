@@ -157,6 +157,16 @@ infrastructure_applications:
       - infrastructure as code
       - machine images
 
+  - name: Radar
+    description: Kubernetes visibility for topology, traffic, and Helm management.
+    repo: https://github.com/skyhook-io/radar
+    packages:
+      homebrew: skyhook-io/tap/radar
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
   - name: Terraform
     docs: https://developer.hashicorp.com/terraform
     repo:
