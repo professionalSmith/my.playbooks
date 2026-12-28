@@ -10,6 +10,17 @@ development_applications:
       - github actions
       - ci
 
+  - name: actionlint
+    description: Static checker for GitHub Actions workflow files.
+    docs: https://rhysd.github.io/actionlint/
+    repo: https://github.com/rhysd/actionlint
+    packages:
+      homebrew: actionlint
+    tags:
+      - command line tool
+      - github actions
+      - linter
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
