@@ -165,6 +165,15 @@ terminal_applications:
       - command line tool
       - text editor
 
+  - name: Mononoki Nerd Font
+    description: Mononoki patched with Nerd Fonts developer icons.
+    docs: https://www.nerdfonts.com/
+    repo: https://github.com/ryanoasis/nerd-fonts
+    packages:
+      homebrew: font-mononoki-nerd-font
+    tags:
+      - fonts
+
   - name: Starship
     description: Cross-shell prompt.
     docs: https://starship.rs/
