@@ -159,6 +159,17 @@ development_applications:
       - yaml diff tool
       - yaml
 
+  - name: GitHub Copilot CLI
+    description: GitHub Copilot coding agent in the terminal.
+    docs: https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli
+    repo: https://github.com/github/copilot-cli
+    packages:
+      homebrew: copilot-cli
+    tags:
+      - command line tool
+      - ai assistant
+      - github
+
   - name: Gnome Meld
     description: Visual diff and merge tool for files, directories, and git projects.
     docs: https://meld.app/
