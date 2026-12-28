@@ -72,6 +72,15 @@ terminal_applications:
       - command line tool
       - spell checker
 
+  - name: GNU awk
+    description: Pattern scanning and text processing language.
+    docs: https://www.gnu.org/software/gawk/
+    packages:
+      homebrew: gawk
+    tags:
+      - command line tool
+      - text processing
+
   - name: GNU core utilities
     description: Basic file, shell and text manipulation utilities expected of every GNU operating system.
     docs: https://www.gnu.org/software/coreutils/
@@ -102,6 +111,34 @@ terminal_applications:
       - command line tool
       - directory visualizer
 
+  - name: Helix
+    description: Post-modern modal text editor.
+    docs: https://helix-editor.com
+    repo: https://github.com/helix-editor/helix
+    packages:
+      homebrew: helix
+    tags:
+      - command line tool
+      - text editor
+
+  - name: Kakoune
+    description: Selection-based modal text editor.
+    repo: https://github.com/mawww/kakoune
+    packages:
+      homebrew: kakoune
+    tags:
+      - command line tool
+      - text editor
+
+  - name: McFly
+    description: Fly through shell history.
+    repo: https://github.com/cantino/mcfly
+    packages:
+      homebrew: mcfly
+    tags:
+      - command line tool
+      - shell history
+
   - name: Micro text-editor
     description: Terminal-based text editor with mouse support.
     docs: https://micro-editor.github.io/
@@ -112,6 +149,48 @@ terminal_applications:
       - command line tool
       - text editor
 
+  - name: Neovim
+    description: Vim fork focused on extensibility and agility.
+    docs: https://neovim.io/
+    repo: https://github.com/neovim/neovim
+    packages:
+      homebrew: neovim
+    tags:
+      - command line tool
+      - text editor
+
+  - name: Nerd Fonts
+    description: Developer fonts patched with icons.
+    docs: https://www.nerdfonts.com/
+    repo: https://github.com/ryanoasis/nerd-fonts
+    packages:
+      homebrew:
+        - font-fira-code-nerd-font
+        - font-hack-nerd-font
+        - font-mononoki-nerd-font
+    tags:
+      - fonts
+
+  - name: ripgrep
+    description: Fast recursive search tool, a grep alternative.
+    repo: https://github.com/BurntSushi/ripgrep
+    packages:
+      homebrew: ripgrep
+    tags:
+      - command line tool
+      - grep replacement
+      - search
+
+  - name: Starship
+    description: Cross-shell prompt.
+    docs: https://starship.rs/
+    repo: https://github.com/starship/starship
+    packages:
+      homebrew: starship
+    tags:
+      - command line tool
+      - shell prompt
+
   - name: tmux
     repo:
       github: https://github.com/tmux/tmux
@@ -120,6 +199,25 @@ terminal_applications:
     tags:
       - command line tool
       - terminal multiplexer
+
+  - name: WezTerm
+    description: GPU-accelerated terminal emulator and multiplexer.
+    docs: https://wezterm.org/
+    repo: https://github.com/wezterm/wezterm
+    packages:
+      homebrew: wezterm
+    tags:
+      - terminal emulator
+      - terminal multiplexer
+
+  - name: witr
+    description: Why is this running?
+    repo: https://github.com/pranshuparmar/witr
+    packages:
+      homebrew: witr
+    tags:
+      - command line tool
+      - process inspection
 
   - name: Yazi
     description: Terminal file manager
@@ -131,6 +229,24 @@ terminal_applications:
     tags:
       - command line tool
       - file manager
+
+  - name: zsh-autosuggestions
+    description: Fish-like autosuggestions for zsh.
+    repo: https://github.com/zsh-users/zsh-autosuggestions
+    packages:
+      homebrew: zsh-autosuggestions
+    tags:
+      - zsh
+      - shell enhancement
+
+  - name: zsh-completions
+    description: Additional completion definitions for zsh.
+    repo: https://github.com/zsh-users/zsh-completions
+    packages:
+      homebrew: zsh-completions
+    tags:
+      - zsh
+      - shell enhancement
 
 terminal_micro:
   extensions:
