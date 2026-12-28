@@ -32,6 +32,16 @@ communications_applications:
       - web browser
       - open source
 
+  - name: Google Chrome
+    description: Web browser from Google.
+    docs: https://www.google.com/chrome/
+    packages:
+      homebrew: google-chrome
+    tags:
+      - web browser
+      - closed source
+      - chromium derivative
+
   - name: Slack
     description: Team communication and collaboration platform
     packages:
