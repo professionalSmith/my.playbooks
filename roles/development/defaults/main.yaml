@@ -73,6 +73,17 @@ development_applications:
       - command line tool
       - ai assistant
 
+  - name: Commitizen
+    description: Conventional commit enforcement, version bumping, and changelog generation.
+    docs: https://commitizen-tools.github.io/commitizen/
+    repo: https://github.com/commitizen-tools/commitizen
+    packages:
+      homebrew: commitizen
+    tags:
+      - command line tool
+      - git enhancement
+      - release management
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
