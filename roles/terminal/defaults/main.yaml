@@ -184,6 +184,12 @@ terminal_applications:
     repo: https://github.com/zsh-users/zsh-completions
     packages:
       homebrew: zsh-completions
+
+  - name: zsh-autosuggestions
+    description: Fish-like autosuggestions for zsh.
+    repo: https://github.com/zsh-users/zsh-autosuggestions
+    packages:
+      homebrew: zsh-autosuggestions
     tags:
       - zsh
       - shell enhancement
