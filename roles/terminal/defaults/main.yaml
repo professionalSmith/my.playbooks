@@ -135,6 +135,13 @@ terminal_applications:
     repo: https://github.com/mawww/kakoune
     packages:
       homebrew: kakoune
+
+  - name: Helix
+    description: Post-modern modal text editor.
+    docs: https://helix-editor.com
+    repo: https://github.com/helix-editor/helix
+    packages:
+      homebrew: helix
     tags:
       - command line tool
       - text editor
