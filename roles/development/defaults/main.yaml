@@ -21,6 +21,17 @@ development_applications:
       - github actions
       - linter
 
+  - name: Ansible
+    description: Automate deployment, configuration, and upgrading.
+    docs: https://docs.ansible.com/
+    repo: https://github.com/ansible/ansible
+    packages:
+      homebrew: ansible
+    tags:
+      - command line tool
+      - configuration management
+      - automation
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
