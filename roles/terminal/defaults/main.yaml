@@ -132,6 +132,15 @@ terminal_applications:
       - command line tool
       - file manager
 
+  - name: zsh-completions
+    description: Additional completion definitions for zsh.
+    repo: https://github.com/zsh-users/zsh-completions
+    packages:
+      homebrew: zsh-completions
+    tags:
+      - zsh
+      - shell enhancement
+
 terminal_micro:
   extensions:
     - name: aspell Spell Checker
