@@ -211,6 +211,15 @@ development_applications:
       - programming language
       - go
 
+  - name: Graphviz
+    description: Graph visualization software.
+    docs: https://graphviz.org/
+    packages:
+      homebrew: graphviz
+    tags:
+      - command line tool
+      - diagramming
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
