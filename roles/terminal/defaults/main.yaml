@@ -102,6 +102,15 @@ terminal_applications:
       - command line tool
       - directory visualizer
 
+  - name: Kakoune
+    description: Selection-based modal text editor.
+    repo: https://github.com/mawww/kakoune
+    packages:
+      homebrew: kakoune
+    tags:
+      - command line tool
+      - text editor
+
   - name: Micro text-editor
     description: Terminal-based text editor with mouse support.
     docs: https://micro-editor.github.io/
