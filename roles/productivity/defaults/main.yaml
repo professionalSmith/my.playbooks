@@ -19,3 +19,14 @@ productivity_applications:
     tags:
       - office suite
       - open source
+
+  - name: Logseq
+    description: Privacy-first, open-source knowledge management platform.
+    docs: https://logseq.com/
+    repo: https://github.com/logseq/logseq
+    packages:
+      homebrew: logseq
+    tags:
+      - knowledge management
+      - note taking
+      - open source
