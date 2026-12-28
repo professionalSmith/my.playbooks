@@ -226,6 +226,15 @@ terminal_applications:
       - terminal emulator
       - terminal multiplexer
 
+  - name: witr
+    description: Why is this running?
+    repo: https://github.com/pranshuparmar/witr
+    packages:
+      homebrew: witr
+    tags:
+      - command line tool
+      - process inspection
+
   - name: Yazi
     description: Terminal file manager
     docs: https://yazi-rs.github.io/
