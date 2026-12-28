@@ -38,4 +38,13 @@ productivity_applications:
       - knowledge management
       - note taking
       - markdown
+
+  - name: Xmind
+    description: Mind mapping and brainstorming tool.
+    docs: https://xmind.com/
+    packages:
+      homebrew: xmind
+    tags:
+      - mind mapping
+      - brainstorming
       - closed source
