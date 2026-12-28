@@ -146,6 +146,17 @@ infrastructure_applications:
       - terraform alternative
       - open source
 
+  - name: Packer
+    description: Build identical machine images for multiple platforms.
+    docs: https://developer.hashicorp.com/packer
+    repo: https://github.com/hashicorp/packer
+    packages:
+      homebrew: hashicorp/tap/packer
+    tags:
+      - command line tools
+      - infrastructure as code
+      - machine images
+
   - name: Terraform
     docs: https://developer.hashicorp.com/terraform
     repo:
