@@ -230,6 +230,16 @@ development_applications:
       - command line tool
       - diff tool
 
+  - name: jsonlint
+    description: JSON parser and validator.
+    repo: https://github.com/zaach/jsonlint
+    packages:
+      homebrew: jsonlint
+    tags:
+      - command line tool
+      - linter
+      - json
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
