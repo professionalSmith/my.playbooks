@@ -220,6 +220,16 @@ development_applications:
       - command line tool
       - diagramming
 
+  - name: herdr
+    description: Agent multiplexer that lives in the terminal.
+    docs: https://herdr.dev
+    packages:
+      homebrew: herdr
+    tags:
+      - command line tool
+      - ai assistant
+      - terminal multiplexer
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
