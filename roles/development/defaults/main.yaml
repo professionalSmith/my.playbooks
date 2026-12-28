@@ -32,6 +32,16 @@ development_applications:
       - configuration management
       - automation
 
+  - name: Antigravity
+    description: Agent orchestration platform from Google.
+    docs: https://antigravity.google/
+    packages:
+      homebrew: antigravity
+    tags:
+      - ai assistant
+      - code editor
+      - closed source
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
