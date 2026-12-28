@@ -97,6 +97,17 @@ development_applications:
       - environment manager
       - python
 
+  - name: delta
+    description: Syntax-highlighting pager for git and diff output.
+    docs: https://dandavison.github.io/delta/
+    repo: https://github.com/dandavison/delta
+    packages:
+      homebrew: git-delta
+    tags:
+      - command line tool
+      - diff visualizer
+      - git enhancement
+
   - name: Deno
     docs: https://docs.deno.com/runtime/
     repo: https://github.com/denoland/deno
