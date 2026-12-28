@@ -23,6 +23,15 @@ communications_applications:
       - websocket client
       - open source
 
+  - name: Firefox
+    description: Web browser from Mozilla.
+    docs: https://www.mozilla.org/firefox/
+    packages:
+      homebrew: firefox
+    tags:
+      - web browser
+      - open source
+
   - name: Slack
     description: Team communication and collaboration platform
     packages:
