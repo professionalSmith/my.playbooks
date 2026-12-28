@@ -280,6 +280,15 @@ development_applications:
       - gui application
       - open source
 
+  - name: lazygit
+    description: Terminal UI for git commands.
+    repo: https://github.com/jesseduffield/lazygit
+    packages:
+      homebrew: lazygit
+    tags:
+      - command line tool
+      - git client
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
