@@ -1,0 +1,11 @@
+productivity_applications:
+  - name: draw.io
+    description: Diagramming application.
+    docs: https://www.drawio.com/
+    repo: https://github.com/jgraph/drawio-desktop
+    packages:
+      homebrew: drawio
+    tags:
+      - diagramming
+      - gui application
+      - open source
