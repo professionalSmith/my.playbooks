@@ -251,6 +251,15 @@ development_applications:
       - configuration language
       - json
 
+  - name: Ladybug
+    description: Embedded graph database built for query speed and scalability.
+    docs: https://ladybugdb.com/
+    packages:
+      homebrew: ladybug
+    tags:
+      - database
+      - graph database
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
