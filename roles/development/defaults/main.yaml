@@ -289,6 +289,16 @@ development_applications:
       - command line tool
       - git client
 
+  - name: libpq
+    description: PostgreSQL C API library and client tools such as psql.
+    docs: https://www.postgresql.org/docs/current/libpq.html
+    packages:
+      homebrew: libpq
+    tags:
+      - command line tool
+      - database client
+      - postgresql
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
