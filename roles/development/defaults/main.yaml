@@ -201,6 +201,16 @@ development_applications:
       - database
       - mysql
 
+  - name: Go
+    description: Open source programming language.
+    docs: https://go.dev/doc/
+    repo: https://github.com/golang/go
+    packages:
+      homebrew: go
+    tags:
+      - programming language
+      - go
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
