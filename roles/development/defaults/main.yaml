@@ -340,6 +340,17 @@ development_applications:
       - ai assistant
       - specification
 
+  - name: OpenSSL
+    description: Cryptography and SSL/TLS toolkit.
+    docs: https://openssl-library.org
+    repo: https://github.com/openssl/openssl
+    packages:
+      homebrew: openssl@3
+    tags:
+      - command line tool
+      - tls
+      - cryptography
+
   - name: ShellCheck
     description: Static analysis tool for shell scripts.
     docs: https://www.shellcheck.net/
