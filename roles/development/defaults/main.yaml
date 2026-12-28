@@ -230,6 +230,16 @@ development_applications:
       - ai assistant
       - terminal multiplexer
 
+  - name: icdiff
+    description: Improved side-by-side colored diff.
+    docs: https://www.jefftk.com/icdiff
+    repo: https://github.com/jeffkaufman/icdiff
+    packages:
+      homebrew: icdiff
+    tags:
+      - command line tool
+      - diff tool
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
