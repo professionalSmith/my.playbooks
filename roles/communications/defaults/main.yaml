@@ -23,6 +23,47 @@ communications_applications:
       - websocket client
       - open source
 
+  - name: Firefox
+    description: Web browser from Mozilla.
+    docs: https://www.mozilla.org/firefox/
+    packages:
+      homebrew: firefox
+    tags:
+      - web browser
+      - open source
+
+  - name: Google Chrome
+    description: Web browser from Google.
+    docs: https://www.google.com/chrome/
+    packages:
+      homebrew: google-chrome
+    tags:
+      - web browser
+      - closed source
+      - chromium derivative
+
+  - name: Mockoon
+    description: Create mock APIs in seconds.
+    docs: https://mockoon.com/
+    repo: https://github.com/mockoon/mockoon
+    packages:
+      homebrew: mockoon
+    tags:
+      - API mocking
+      - API testing
+      - development
+      - open source
+
+  - name: Opera
+    description: Web browser.
+    docs: https://www.opera.com/
+    packages:
+      homebrew: opera
+    tags:
+      - web browser
+      - closed source
+      - chromium derivative
+
   - name: Slack
     description: Team communication and collaboration platform
     packages:
