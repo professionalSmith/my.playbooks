@@ -130,6 +130,16 @@ terminal_applications:
     tags:
       - fonts
 
+  - name: Helix
+    description: Post-modern modal text editor.
+    docs: https://helix-editor.com
+    repo: https://github.com/helix-editor/helix
+    packages:
+      homebrew: helix
+    tags:
+      - command line tool
+      - text editor
+
   - name: Micro text-editor
     description: Terminal-based text editor with mouse support.
     docs: https://micro-editor.github.io/
