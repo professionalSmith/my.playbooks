@@ -63,6 +63,16 @@ development_applications:
       - linter
       - make
 
+  - name: Claude Code
+    description: Terminal-based AI coding assistant.
+    docs: https://docs.claude.com/en/docs/claude-code/overview
+    repo: https://github.com/anthropics/claude-code
+    packages:
+      homebrew: claude-code
+    tags:
+      - command line tool
+      - ai assistant
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
