@@ -290,6 +290,16 @@ development_applications:
       - database client
       - postgresql
 
+  - name: mkcert
+    description: Make locally trusted development certificates.
+    repo: https://github.com/FiloSottile/mkcert
+    packages:
+      homebrew: mkcert
+    tags:
+      - command line tool
+      - tls
+      - certificates
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
