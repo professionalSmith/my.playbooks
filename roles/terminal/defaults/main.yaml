@@ -72,6 +72,15 @@ terminal_applications:
       - command line tool
       - spell checker
 
+  - name: GNU awk
+    description: Pattern scanning and text processing language.
+    docs: https://www.gnu.org/software/gawk/
+    packages:
+      homebrew: gawk
+    tags:
+      - command line tool
+      - text processing
+
   - name: GNU core utilities
     description: Basic file, shell and text manipulation utilities expected of every GNU operating system.
     docs: https://www.gnu.org/software/coreutils/
