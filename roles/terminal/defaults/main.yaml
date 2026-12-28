@@ -194,6 +194,16 @@ terminal_applications:
       - command line tool
       - text editor
 
+  - name: ripgrep
+    description: Fast recursive search tool, a grep alternative.
+    repo: https://github.com/BurntSushi/ripgrep
+    packages:
+      homebrew: ripgrep
+    tags:
+      - command line tool
+      - grep replacement
+      - search
+
   - name: tmux
     repo:
       github: https://github.com/tmux/tmux
