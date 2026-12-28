@@ -129,6 +129,16 @@ development_applications:
       - diff tool
       - git enhancement
 
+  - name: editorconfig-checker
+    description: Verify files are in harmony with .editorconfig.
+    docs: https://editorconfig-checker.github.io/
+    repo: https://github.com/editorconfig-checker/editorconfig-checker
+    packages:
+      homebrew: editorconfig-checker
+    tags:
+      - command line tool
+      - linter
+
   - name: GitHub CLI
     repo:
       github:
