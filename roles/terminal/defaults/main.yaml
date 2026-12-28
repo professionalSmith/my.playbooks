@@ -121,6 +121,15 @@ terminal_applications:
       - command line tool
       - directory visualizer
 
+  - name: Hack Nerd Font
+    description: Hack patched with Nerd Fonts developer icons.
+    docs: https://www.nerdfonts.com/
+    repo: https://github.com/ryanoasis/nerd-fonts
+    packages:
+      homebrew: font-hack-nerd-font
+    tags:
+      - fonts
+
   - name: Micro text-editor
     description: Terminal-based text editor with mouse support.
     docs: https://micro-editor.github.io/
