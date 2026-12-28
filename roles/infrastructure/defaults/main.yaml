@@ -17,6 +17,18 @@ infrastructure_applications:
       - containers
       - docker
 
+  - name: eksctl
+    description: Create and manage clusters on Amazon EKS.
+    docs: https://eksctl.io
+    repo: https://github.com/eksctl-io/eksctl
+    packages:
+      homebrew: eksctl
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+      - aws
+
   - name: Helm
     repo:
       github: https://github.com/helm/helm
