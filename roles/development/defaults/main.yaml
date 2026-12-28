@@ -330,6 +330,16 @@ development_applications:
       - ai
       - llm runner
 
+  - name: OpenSpec
+    description: Spec-driven development for AI coding assistants.
+    docs: https://openspec.dev/
+    packages:
+      homebrew: openspec
+    tags:
+      - command line tool
+      - ai assistant
+      - specification
+
   - name: ShellCheck
     description: Static analysis tool for shell scripts.
     docs: https://www.shellcheck.net/
