@@ -149,6 +149,15 @@ terminal_applications:
       - command line tool
       - text editor
 
+  - name: McFly
+    description: Fly through shell history.
+    repo: https://github.com/cantino/mcfly
+    packages:
+      homebrew: mcfly
+    tags:
+      - command line tool
+      - shell history
+
   - name: Micro text-editor
     description: Terminal-based text editor with mouse support.
     docs: https://micro-editor.github.io/
