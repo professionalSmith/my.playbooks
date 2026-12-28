@@ -17,6 +17,29 @@ infrastructure_applications:
       - containers
       - docker
 
+  - name: eksctl
+    description: Create and manage clusters on Amazon EKS.
+    docs: https://eksctl.io
+    repo: https://github.com/eksctl-io/eksctl
+    packages:
+      homebrew: eksctl
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+      - aws
+
+  - name: Headlamp
+    description: User interface for Kubernetes.
+    docs: https://headlamp.dev/
+    repo: https://github.com/kubernetes-sigs/headlamp
+    packages:
+      homebrew: headlamp
+    tags:
+      - gui application
+      - kubernetes
+      - cluster management
+
   - name: Helm
     repo:
       github: https://github.com/helm/helm
@@ -39,6 +62,26 @@ infrastructure_applications:
       - kubernetes
       - package management
 
+  - name: ipcalc
+    description: Calculate network masks and ranges from an IP address.
+    docs: https://jodies.de/ipcalc
+    packages:
+      homebrew: ipcalc
+    tags:
+      - command line tools
+      - networking
+
+  - name: k9s
+    description: Terminal UI to manage Kubernetes clusters.
+    docs: https://k9scli.io/
+    repo: https://github.com/derailed/k9s
+    packages:
+      homebrew: k9s
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
   - name: kubecolor
     repo:
       github: https://github.com/kubecolor/kubecolor
@@ -55,6 +98,16 @@ infrastructure_applications:
       github: https://github.com/kubernetes/kubectl
     packages:
       homebrew: kubectl
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
+  - name: kubectx
+    description: Switch between kubectl contexts and namespaces.
+    repo: https://github.com/ahmetb/kubectx
+    packages:
+      homebrew: kubectx
     tags:
       - command line tools
       - kubernetes
@@ -93,6 +146,27 @@ infrastructure_applications:
       - terraform alternative
       - open source
 
+  - name: Packer
+    description: Build identical machine images for multiple platforms.
+    docs: https://developer.hashicorp.com/packer
+    repo: https://github.com/hashicorp/packer
+    packages:
+      homebrew: hashicorp/tap/packer
+    tags:
+      - command line tools
+      - infrastructure as code
+      - machine images
+
+  - name: Radar
+    description: Kubernetes visibility for topology, traffic, and Helm management.
+    repo: https://github.com/skyhook-io/radar
+    packages:
+      homebrew: skyhook-io/tap/radar
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
   - name: Terraform
     docs: https://developer.hashicorp.com/terraform
     repo:
@@ -104,6 +178,16 @@ infrastructure_applications:
       - infrastructure provisioning
       - infrastructure as code
 
+  - name: Terraformer
+    description: Generate Terraform files from existing infrastructure.
+    repo: https://github.com/GoogleCloudPlatform/terraformer
+    packages:
+      homebrew: terraformer
+    tags:
+      - command line tools
+      - infrastructure as code
+      - terraform
+
   - name: Tilt
     repo:
       github: https://github.com/tilt-dev/tilt
@@ -114,6 +198,17 @@ infrastructure_applications:
       - containers
       - development
       - environment management
+
+  - name: Trivy
+    description: Vulnerability scanner for container images, file systems, and Git repos.
+    docs: https://trivy.dev/
+    repo: https://github.com/aquasecurity/trivy
+    packages:
+      homebrew: trivy
+    tags:
+      - command line tools
+      - containers
+      - security scanner
 
 infrastructure_vscode:
   extensions:
