@@ -199,6 +199,17 @@ infrastructure_applications:
       - development
       - environment management
 
+  - name: Trivy
+    description: Vulnerability scanner for container images, file systems, and Git repos.
+    docs: https://trivy.dev/
+    repo: https://github.com/aquasecurity/trivy
+    packages:
+      homebrew: trivy
+    tags:
+      - command line tools
+      - containers
+      - security scanner
+
 infrastructure_vscode:
   extensions:
     - name: Container Tools for Visual Studio Code
