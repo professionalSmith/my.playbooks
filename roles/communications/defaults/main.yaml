@@ -54,6 +54,16 @@ communications_applications:
       - development
       - open source
 
+  - name: Opera
+    description: Web browser.
+    docs: https://www.opera.com/
+    packages:
+      homebrew: opera
+    tags:
+      - web browser
+      - closed source
+      - chromium derivative
+
   - name: Slack
     description: Team communication and collaboration platform
     packages:
