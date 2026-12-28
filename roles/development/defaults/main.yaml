@@ -181,6 +181,16 @@ development_applications:
       - gui application
       - command line tool
 
+  - name: GNU Make
+    description: Utility for directing compilation.
+    docs: https://www.gnu.org/software/make/
+    packages:
+      homebrew: make
+    tags:
+      - command line tool
+      - build tool
+      - command runner
+
   - name: Node Version Manager (nvm)
     docs:
     repo: https://github.com/nvm-sh/nvm
