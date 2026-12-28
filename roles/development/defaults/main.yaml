@@ -53,6 +53,16 @@ development_applications:
       - security scanner
       - static analysis
 
+  - name: checkmake
+    description: Linter for Makefiles.
+    repo: https://github.com/checkmake/checkmake
+    packages:
+      homebrew: checkmake
+    tags:
+      - command line tool
+      - linter
+      - make
+
   - name: Conda
     description: Python version and package manager.
     docs: https://www.anaconda.com/docs/getting-started/miniconda/main
