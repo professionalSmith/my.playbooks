@@ -433,6 +433,15 @@ development_applications:
       - git client
       - gui
 
+  - name: Temurin
+    description: JDK from the Eclipse Foundation (Adoptium).
+    docs: https://adoptium.net/
+    packages:
+      homebrew: temurin
+    tags:
+      - programming language
+      - java
+
   - name: uv
     description: Python version, package, environment, and project manager.
     docs: https://docs.astral.sh/uv/
