@@ -361,6 +361,17 @@ development_applications:
       - tls
       - cryptography
 
+  - name: pipx
+    description: Execute binaries from Python packages in isolated environments.
+    docs: https://pipx.pypa.io
+    repo: https://github.com/pypa/pipx
+    packages:
+      homebrew: pipx
+    tags:
+      - command line tool
+      - package manager
+      - python
+
   - name: ShellCheck
     description: Static analysis tool for shell scripts.
     docs: https://www.shellcheck.net/
