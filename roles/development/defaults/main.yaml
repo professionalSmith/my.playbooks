@@ -362,6 +362,16 @@ development_applications:
       - package manager
       - python
 
+  - name: reviewdog
+    description: Automated code review tool integrated with any code analysis tool.
+    repo: https://github.com/reviewdog/reviewdog
+    packages:
+      homebrew: reviewdog/tap/reviewdog
+    tags:
+      - command line tool
+      - code review
+      - ci
+
   - name: ShellCheck
     description: Static analysis tool for shell scripts.
     docs: https://www.shellcheck.net/
