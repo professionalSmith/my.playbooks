@@ -71,6 +71,17 @@ infrastructure_applications:
       - command line tools
       - networking
 
+  - name: k9s
+    description: Terminal UI to manage Kubernetes clusters.
+    docs: https://k9scli.io/
+    repo: https://github.com/derailed/k9s
+    packages:
+      homebrew: k9s
+    tags:
+      - command line tools
+      - kubernetes
+      - cluster management
+
   - name: kubecolor
     repo:
       github: https://github.com/kubecolor/kubecolor
