@@ -372,6 +372,17 @@ development_applications:
       - code review
       - ci
 
+  - name: Semgrep
+    description: Detect and prevent bugs and anti-patterns in a codebase.
+    docs: https://semgrep.dev/docs/
+    repo: https://github.com/semgrep/semgrep
+    packages:
+      homebrew: semgrep
+    tags:
+      - command line tool
+      - static analysis
+      - security scanner
+
   - name: ShellCheck
     description: Static analysis tool for shell scripts.
     docs: https://www.shellcheck.net/
