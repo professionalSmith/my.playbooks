@@ -318,6 +318,17 @@ development_applications:
       - javascript
       - version management
 
+  - name: Ollama
+    description: Create, run, and share large language models locally.
+    docs: https://ollama.com/
+    repo: https://github.com/ollama/ollama
+    packages:
+      homebrew: ollama
+    tags:
+      - command line tool
+      - ai
+      - llm runner
+
   - name: Semgrep
     description: Detect and prevent bugs and anti-patterns in a codebase.
     docs: https://semgrep.dev/docs/
