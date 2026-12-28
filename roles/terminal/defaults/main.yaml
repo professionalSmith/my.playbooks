@@ -246,6 +246,15 @@ terminal_applications:
       - command line tool
       - file manager
 
+  - name: zsh-autosuggestions
+    description: Fish-like autosuggestions for zsh.
+    repo: https://github.com/zsh-users/zsh-autosuggestions
+    packages:
+      homebrew: zsh-autosuggestions
+    tags:
+      - zsh
+      - shell enhancement
+
 terminal_micro:
   extensions:
     - name: aspell Spell Checker
